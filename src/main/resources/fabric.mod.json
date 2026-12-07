@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "junkfilter",
+  "version": "${version}",
+  "name": "Junk Filter",
+  "description": "Stops junk blocks (stone, cobblestone, deepslate...) from being picked up. They stay on the ground. Editable via data pack tag.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.junkfilter.JunkFilter"]
+  },
+  "mixins": ["junkfilter.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
